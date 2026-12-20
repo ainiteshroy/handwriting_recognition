@@ -29,4 +29,4 @@ demo = gr.Interface(
     title="Handwritten Digit Recognizer"
 )
 
-demo.launch()
+demo.launch(share=True)
